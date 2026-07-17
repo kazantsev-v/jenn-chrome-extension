@@ -190,6 +190,12 @@ textarea::placeholder {
   background: rgba(195, 177, 225, 0.08);
 }
 
+.btn-success {
+  border-color: rgba(135, 197, 197, 0.4);
+  background: rgba(135, 197, 197, 0.12);
+  color: #87C5C5;
+}
+
 .btn-icon {
   font-size: 13px;
   line-height: 1;

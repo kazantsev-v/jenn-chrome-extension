@@ -88,6 +88,13 @@ async function sendMessage(text, meta = {}) {
 
     showToast(toast, '✓ Отправлено', true)
     input.value = ''
+
+    if (meta.type === 'bookmark') {
+      const prev = bookmarkBtn.innerHTML
+      bookmarkBtn.innerHTML = '<span class="btn-icon">✓</span> Закладка'
+      bookmarkBtn.classList.add('btn-success')
+      setTimeout(() => { bookmarkBtn.innerHTML = prev; bookmarkBtn.classList.remove('btn-success') }, 2500)
+    }
   } catch (e) {
     showToast(toast, `✗ ${e.message}`, false, 4000)
   } finally {
